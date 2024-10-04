@@ -1,1 +1,1 @@
-Welcome to the cakemail-app-doc wiki!
+Welcome to the cakemail-app wiki!
